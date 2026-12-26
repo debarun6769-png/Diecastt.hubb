@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101112">
+  <meta name="description" content="INSIGHT — a collector-owned diecast store. Discover your next miniature car.">
+  <title>INSIGHT — Diecast for Collectors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A COLLECTOR-OWNED DIECAST STORE <span>·</span> INDIA</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="INSIGHT home"><span class="brand-mark">I<span>/</span></span><span>INSIGHT<small>DIECAST COLLECTIVE</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-trigger" id="cartOpen" aria-label="Open cart">BAG <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="red-dot"></span> THE COLLECTOR'S GARAGE</p>
+        <h1>DISCOVER YOUR<br><em>NEXT DIECAST.</em></h1>
+        <p class="hero-copy">A collection made for collectors. Find the details, castings and miniature legends worth adding to your shelf.</p>
+        <a class="button button-red" href="#shop">EXPLORE COLLECTION <span>↗</span></a>
+        <div class="hero-meta"><span>01 / COLLECT</span><span>CURATED MINIATURES · INDIA</span></div>
+      </div>
+      <div class="hero-art" aria-label="Stylised miniature sports car illustration">
+        <div class="art-label">SCALE<br>MATTERS.</div>
+        <div class="car-graphic"><div class="car-roof"></div><div class="car-body"></div><i class="wheel wheel-one"></i><i class="wheel wheel-two"></i><span class="car-line"></span></div>
+        <div class="art-number">1:64</div>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading"><div><p class="eyebrow">BROWSE THE GARAGE</p><h2>Find your <em>scale.</em></h2></div><span class="section-index">01 — CATEGORIES</span></div>
+      <div class="category-grid">
+        <button class="category-card" data-category="Hot Wheels"><span class="category-no">01</span><span class="category-name">HOT WHEELS</span><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="Matchbox"><span class="category-no">02</span><span class="category-name">MATCHBOX</span><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="Premium Diecast"><span class="category-no">03</span><span class="category-name">PREMIUM<br>DIECAST</span><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="Mainline Cars"><span class="category-no">04</span><span class="category-name">MAINLINE<br>CARS</span><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="Special Editions"><span class="category-no">05</span><span class="category-name">SPECIAL<br>EDITIONS</span><span class="category-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">THE CURRENT LINE-UP</p><h2>Featured <em>finds.</em></h2></div><span class="section-index">02 — SHOP</span></div>
+      <div class="shop-toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search cars, brands..." aria-label="Search products"></label>
+        <div class="filters">
+          <select id="brandFilter" aria-label="Filter by brand"><option value="">All brands</option><option>Hot Wheels</option><option>Matchbox</option><option>Maisto</option></select>
+          <select id="availabilityFilter" aria-label="Filter availability"><option value="">Any availability</option><option value="available">In stock</option><option value="sold">Sold out</option></select>
+          <select id="sortSelect" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="new">Newest first</option></select>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No cars match those filters. Try another search.</p>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div class="manifesto-image"><span>INSIGHT<br>COLLECTIVE</span><b>EST. 2026</b></div>
+      <div class="manifesto-copy"><p class="eyebrow">A LITTLE ABOUT US</p><h2>MORE THAN<br>JUST <em>MINIATURES.</em></h2><p>INSIGHT is an independent, collector-owned diecast store built around the joy of finding your next favourite casting. Explore miniature cars, discover new additions and give great models a new home.</p><a href="#shop" class="text-link">TAKE A LOOK AROUND <span>↗</span></a></div>
+    </section>
+
+    <section class="contact-strip" id="contact"><div><p class="eyebrow">HAVE A QUESTION OR A CAR IN MIND?</p><h2>LET'S TALK <em>DIECAST.</em></h2></div><a class="button button-light" id="contactWhatsApp" href="#" target="_blank" rel="noopener">CHAT ON WHATSAPP ↗</a></section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a class="brand footer-brand" href="#home"><span class="brand-mark">I<span>/</span></span><span>INSIGHT<small>DIECAST COLLECTIVE</small></span></a><p>Small scale. Big passion.</p><div class="footer-links"><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#" id="instagramLink">Instagram ↗</a></div></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> INSIGHT. ALL RIGHTS RESERVED.</span><span>Independent reseller. Not affiliated with or endorsed by Mattel, Hot Wheels or Matchbox.</span></div>
+  </footer>
+
+  <button class="floating-wa" id="floatingWhatsApp" aria-label="Contact on WhatsApp">◉</button>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Shopping bag <span id="drawerCount">(0)</span></h2></div><button class="icon-button" id="cartClose" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><p>Shipping, if applicable, can be confirmed on WhatsApp.</p><button class="button button-red full" id="checkoutButton">CHECK OUT VIA WHATSAPP ↗</button></div>
+  </aside>
+
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal-card"><button class="icon-button modal-close" id="modalClose" aria-label="Close details">×</button><div id="modalContent"></div></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
